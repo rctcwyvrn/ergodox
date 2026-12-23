@@ -21,7 +21,8 @@ Flashing without root needs `hardware.keyboard.qmk.enable = true;` in the NixOS 
 A new folder in `keymaps/` becomes a build target. To change the default, edit
 `defaultKeymap` in `flake.nix`.
 
-`reference/` holds the `.hex` files built in 2022. Both keymaps produce the same key
-tables as those builds.
+`reference/` holds the `.hex` files built in 2022. Since then the top row of
+`lily-qwerty-code` became `1234567890-=`, replacing the symbols and `{ }`. The
+staggered-pinky key table is unchanged from its build.
 
 QMK is pinned to b2ad047d, the commit those were built from.
