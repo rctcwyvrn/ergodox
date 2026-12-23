@@ -8,12 +8,11 @@
 
 - Arrow keys follow VIM convention.
 
-- On the top row only symbols are used (not numbers),
-  it's expected the symbol layer's number-pad layout will be used for numbers.
+- The top row is `1234567890-=` in order, with 6 and 7 on the inner keys.
+  Shift gives the regular QWERTY symbols.
 
-- Symbols match regular QWERTY.
-  except for '()' which are grouped with other brackets.
-  In their place -/= keys are placed, which almost matches a regular layout.
+- '()' also have their own keys, grouped with the square brackets.
+  '{}' are Shift + '[]'.
 
 - Brackets are placed symmetrically along the center edges,
   if using keys from both sides is inconvenient - the symbol layer has macros
@@ -53,7 +52,7 @@ using `CFQ_` prefixed defines which can be set by passing `EXTRAFLAGS` to make.
 
 ```
 .--------------------------------------------------.  .--------------------------------------------------.
-| Grave  |   !  |   @  |   #  |   $  |   %  |   {  |  |  }   |   ^  |   &  |   *  |   -  |   =  | BSpace |
+| Grave  |   1  |   2  |   3  |   4  |   5  |   6  |  |  7   |   8  |   9  |   0  |   -  |   =  | BSpace |
 |--------+------+------+------+------+------+------|  |------+------+------+------+------+------+--------|
 | Tab    |   Q  |   W  |   E  |   R  |   T  |   (  |  |  )   |   Y  |   U  |   I  |   O  |   P  |   \    |
 |--------+------+------+------+------+------|      |  |      |------+------+------+------+------+--------|
@@ -61,10 +60,10 @@ using `CFQ_` prefixed defines which can be set by passing `EXTRAFLAGS` to make.
 |--------+------+------+------+------+------|   [  |  |  ]   |------+------+------+------+------+--------|
 | LShift |   Z  |   X  |   C  |   V  |   B  |      |  |      |   N  |   M  |   ,  |   .  |   /  | RShift |
 '--------+------+------+------+------+-------------'  '-------------+------+------+------+------+--------'
-  | LCtl |Super | Alt  | App  | Menu |                              | Left | Down | Up   |Right | Del  |
+  | LCtl |Super | Alt  | Del  |Space |                              | Left | Down | Up   |Right | Del  |
   '----------------------------------'                              '----------------------------------'
                                      .-------------.  .-------------.
-                                     |BSpace| Del  |  | Home | End  |
+                                     |  F6  | Del  |  | Home | End  |
                               .------+------+------|  |------+------+------.
                               |      |      |CapsLk|  | PgUp |      |      |
                               |Space | ~L1  |------|  |------| ~L2  |Enter |
@@ -179,6 +178,9 @@ Notes:
 ```
 
 ## Changelog
+
+- 2026/12/22
+  Use numbers instead of symbols on the top row, in place of the '{}' keys.
 
 - 2019/11/20
   Move space to thumb cluster
