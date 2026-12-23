@@ -1,0 +1,81 @@
+{
+  "nodes": {
+    "lufa": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1661479795,
+        "narHash": "sha256-BCaLSOn9ksj0+gYNdiTkZqrgKbGEbWNxnxrh3TOpsOY=",
+        "owner": "qmk",
+        "repo": "lufa",
+        "rev": "549b97320d515bfca2f95c145a67bd13be968faa",
+        "type": "github"
+      },
+      "original": {
+        "owner": "qmk",
+        "repo": "lufa",
+        "rev": "549b97320d515bfca2f95c145a67bd13be968faa",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1795371335,
+        "narHash": "sha256-oa2P5WZer1A4wuhatl92JyHHEjrrOdIyuvTuI5LUi9Q=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "619c39f6eac5d1ed6b8f073a9414baf7034b2356",
+        "type": "github"
+      }
+    },
+    "printf": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1656536398,
+        "narHash": "sha256-RgeQ1Hg1j9DF4C2N/0Qh6iGAFg8vAY1NdbxFMCcMoGQ=",
+        "owner": "qmk",
+        "repo": "printf",
+        "rev": "c2e3b4e10d281e7f0f694d3ecbd9f320977288cc",
+        "type": "github"
+      },
+      "original": {
+        "owner": "qmk",
+        "repo": "printf",
+        "rev": "c2e3b4e10d281e7f0f694d3ecbd9f320977288cc",
+        "type": "github"
+      }
+    },
+    "qmk_firmware": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1663020617,
+        "narHash": "sha256-STZS2ZXISrL0yEWw7rvbGeM7dqvbjPSB67oYK2KV0ZQ=",
+        "owner": "qmk",
+        "repo": "qmk_firmware",
+        "rev": "b2ad047d7f09be14667927d058b36737d8248994",
+        "type": "github"
+      },
+      "original": {
+        "owner": "qmk",
+        "repo": "qmk_firmware",
+        "rev": "b2ad047d7f09be14667927d058b36737d8248994",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "lufa": "lufa",
+        "nixpkgs": "nixpkgs",
+        "printf": "printf",
+        "qmk_firmware": "qmk_firmware"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

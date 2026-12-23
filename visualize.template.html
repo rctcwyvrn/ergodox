@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ErgoDox keymap</title>
+<meta name="claude:search" content="A keyboard layout diagram for a split ErgoDox EZ. It draws both halves and the angled thumb clusters for all four layers: base, keypad and brackets, function and mouse, numbers and words. Flat lilac page with white and dark keycaps. Also called a keymap cheat sheet or layer reference.">
+<meta name="viewport" content="width=device-width">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#c8b6f2,#1c1430);--alt:light-dark(#b9a3ec,#251b3f);--ink:light-dark(#21153d,#efe8ff);
+--key:light-dark(#fff,#e9e0ff);--keyink:#21153d;--sys:light-dark(#3a2768,#5a4294);--sysink:#fff;
+--hot:#ff6a3d;--line:light-dark(#8268c4,#5b4a85);--faint:light-dark(#4f3b85,#a695d1)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 Rubik,system-ui,sans-serif}
+.top,section{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.top{padding-bottom:0}
+section:nth-of-type(even){background:var(--alt)}
+.top>*,header,.board{max-width:1240px;margin-inline:auto}
+h1{font-size:clamp(32px,5vw,46px);line-height:1.05;margin-block:0 8px}
+h2{font-size:26px;line-height:1.15;margin:0}
+p{margin-block:4px 0;max-width:68ch}header p{margin-inline:0}
+.board{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:20px}
+svg{display:block;width:100%;height:auto}
+text{font-family:inherit;font-weight:500;text-anchor:middle;dominant-baseline:central}
+.key rect{fill:var(--key)}.key text{fill:var(--keyink)}
+.sys rect{fill:var(--sys)}.sys text{fill:var(--sysink)}
+.layer rect,.held rect{fill:var(--hot)}.layer text,.held text{fill:#21153d}
+.thru rect,.none rect{fill:none;stroke:var(--line);stroke-width:1.5}.thru text{fill:var(--faint);font-weight:400}
+.none rect{stroke-dasharray:5 5}
+@media(max-width:860px){.board{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top"><h1>ErgoDox keymap</h1>
+<p>{{name}}. Orange keys switch layers. On the other layers, outlined keys keep their base function.</p></div>
+{{sections}}</body>
+</html>
