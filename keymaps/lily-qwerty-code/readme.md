@@ -60,7 +60,7 @@ using `CFQ_` prefixed defines which can be set by passing `EXTRAFLAGS` to make.
 |--------+------+------+------+------+------|   [  |  |  ]   |------+------+------+------+------+--------|
 | LShift |   Z  |   X  |   C  |   V  |   B  |      |  |      |   N  |   M  |   ,  |   .  |   /  | RShift |
 '--------+------+------+------+------+-------------'  '-------------+------+------+------+------+--------'
-  | LCtl |Super | Alt  | Del  |Space |                              | Left | Down | Up   |Right | Del  |
+  | LCtl | Alt  |Super | Del  |Space |                              | Left | Down | Up   |Right | Del  |
   '----------------------------------'                              '----------------------------------'
                                      .-------------.  .-------------.
                                      |  F6  | Del  |  | Home | End  |
@@ -181,6 +181,7 @@ Notes:
 
 - 2026/12/22
   Use numbers instead of symbols on the top row, in place of the '{}' keys.
+  Swap Alt and Super.
 
 - 2019/11/20
   Move space to thumb cluster
