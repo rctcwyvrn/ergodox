@@ -20,8 +20,9 @@ A new folder in `keymaps/` becomes a build target. To change the default, edit
 `defaultKeymap` in `flake.nix`.
 
 `reference/` holds the `.hex` built in 2022. Since then the top row became
-`1234567890-=`, replacing the symbols and the `{ }` keys, and Alt and Super swapped
-places. To flash it, run this in `nix develop`:
+`1234567890-=`, replacing the symbols and the `{ }` keys, Alt and Super swapped
+places, brightness keys replaced the mouse wheel, and Fn + Backspace became Reset.
+To flash it, run this in `nix develop`:
 
 ```sh
 teensy-loader-cli -mmcu=atmega32u4 -w -v reference/lily-qwerty-code.hex

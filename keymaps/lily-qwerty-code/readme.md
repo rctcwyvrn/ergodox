@@ -122,14 +122,19 @@ Notes:
 
 ## Keymap 2: F-Keys, Media & Mouse Keys
 
+Notes:
+
+- Reset puts the board in its bootloader, ready to flash.
+  It stops typing until it is flashed or replugged.
+
 ```
 .--------------------------------------------------.  .--------------------------------------------------.
-|        |      |      |      |      |      |      |  | Mute |      |  F10 |  F11 |  F12 |      |        |
+|        |      |      |      |      |      |      |  | Mute |      |  F10 |  F11 |  F12 |      | Reset  |
 |--------+------+------+------+------+------+------|  |------+------+------+------+------+------+--------|
-|        |      |      | MsUp |      |      |MWhlUp|  |VolUp |      |  F7  |  F8  |  F9  |      |        |
+|        |      |      | MsUp |      |      |BriUp |  |VolUp |      |  F7  |  F8  |  F9  |      |        |
 |--------+------+------+------+------+------|      |  |      |------+------+------+------+------+--------|
 |        |      |MsLeft|MsDown|MsRght|      |------|  |------|      |  F4  |  F5  |  F6  |      |        |
-|--------+------+------+------+------+------|MWhlDn|  |VolDn |------+------+------+------+------+--------|
+|--------+------+------+------+------+------|BriDn |  |VolDn |------+------+------+------+------+--------|
 |        |      | Rclk | Mclk | Lclk |      |      |  |      |      |  F1  |  F2  |  F3  |      |        |
 '--------+------+------+------+------+-------------'  '-------------+------+------+------+------+--------'
   |      |      |      |      |      |                              |      |      |      |      |      |
@@ -178,6 +183,10 @@ Notes:
 ```
 
 ## Changelog
+
+- 2026/12/24
+  Replace the mouse wheel keys with brightness, mirroring the volume keys.
+  Add a reset key on L2 + Backspace.
 
 - 2026/12/22
   Use numbers instead of symbols on the top row, in place of the '{}' keys.

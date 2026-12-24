@@ -29,7 +29,7 @@ LABELS = {
     "APP": "Menu", "NLCK": "Num", "KP_SLASH": "/", "KP_ASTERISK": "*",
     "KP_MINUS": "-", "KP_PLUS": "+", "KP_ENTER": "Enter", "KP_DOT": ".",
     "MUTE": "Mute", "VOLU": "Vol+", "VOLD": "Vol-", "MRWD": "Rew", "MFFD": "Fwd",
-    "MPRV": "Prev", "MNXT": "Next", "MPLY": "Play",
+    "MPRV": "Prev", "MNXT": "Next", "MPLY": "Play", "BRIU": "Bri+", "BRID": "Bri-",
     "MS_U": "Ms ↑", "MS_D": "Ms ↓", "MS_L": "Ms ←", "MS_R": "Ms →",
     "BTN1": "L clk", "BTN2": "R clk", "BTN3": "M clk", "WH_U": "Whl ↑", "WH_D": "Whl ↓",
 }
@@ -44,7 +44,7 @@ MACROS = {
     "M_ARROW_LMINUS": "<-", "M_ARROW_REQL": "=>", "M_ARROW_LEQL": "<=",
     "DYN_REC_START1": "Rec 1", "DYN_REC_START2": "Rec 2", "DYN_REC_STOP": "Stop",
     "DYN_MACRO_PLAY1": "Play 1", "DYN_MACRO_PLAY2": "Play 2",
-    "CFQ_KC_FN1": "Pad", "CFQ_KC_FN2": "Fn",
+    "CFQ_KC_FN1": "Pad", "CFQ_KC_FN2": "Fn", "QK_BOOT": "Reset",
 }
 SYSTEM = {
     "TAB", "ESC", "SPC", "ENT", "BSPC", "DEL", "INS", "CAPS", "HOME", "END", "PGUP",

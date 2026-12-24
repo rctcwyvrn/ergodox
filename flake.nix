@@ -82,7 +82,7 @@
           name = "flash-${keymap}";
           runtimeInputs = [ pkgs.teensy-loader-cli ];
           text = ''
-            echo "Flashing ${keymap}. Press the reset button (small hole, top right of the right half)."
+            echo "Flashing ${keymap}. Press Fn + Backspace, or the reset button (small hole, top right of the right half)."
             teensy-loader-cli -mmcu=atmega32u4 -w -v ${firmware keymap}/${keymap}.hex
           '';
         };
